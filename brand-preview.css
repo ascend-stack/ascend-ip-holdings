@@ -573,3 +573,12 @@ textarea:focus-visible {
     letter-spacing: 2.2px;
   }
 }
+
+/* Capability cards share the site's existing engineering imagery. */
+#capabilities .card{min-height:285px;background-image:linear-gradient(0deg,#060b11f5 0%,#060b11d9 45%,#060b1166 100%),var(--capability-art);background-size:cover;background-position:var(--capability-position,center);border-color:#8db7d744}
+#capabilities .card:nth-child(1){--capability-art:url("assets/turbine-detail.webp");--capability-position:35% center}
+#capabilities .card:nth-child(2){--capability-art:url("assets/engineering-hero.webp");--capability-position:72% center}
+#capabilities .card:nth-child(3){--capability-art:url("assets/ascend-engineering-bg.png");--capability-position:45% center}
+#capabilities .card:nth-child(4){--capability-art:url("assets/engineering-hero.webp");--capability-position:25% center}
+#capabilities .card p{color:#e0e7ed}#capabilities .card svg{stroke:#e7f2fc}
+@media(max-width:480px){#capabilities .card{min-height:240px}}
