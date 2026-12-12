@@ -20,8 +20,8 @@ Verified December 11, 2026 (America/Chicago).
 - README.md and scripts/build-public.mjs show branded page-not-found output.
 - Emblem links to https://corporate.ascendstrategicholdingsllc.com/.
 - Local build/link/asset/allowlist checks passed before deployment.
-- Root domain shown Active, SSL enabled in Cloudflare. www initially Verifying while already resolving and redirecting.
-- Cloudflare displays a Git connection warning despite successful initial import/build; future automatic deployment requires verification.
+- Root and www domains both shown Active, SSL enabled in Cloudflare.
+- Founder approved adding only ascend-ip-holdings to the existing Cloudflare GitHub App installation. Saved repository selection; other five repository grants unchanged. Cloudflare Git connection warning cleared. This record update verifies the automatic build trigger.
 
 ## Rollback reference
 Prior web CNAME values for root and www: ascend-stack.github.io, Proxied, Auto TTL. These previously served a GitHub Pages 404; restoring them would restore that broken destination. Prefer Cloudflare deployment rollback for future content regressions.
