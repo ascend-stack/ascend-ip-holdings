@@ -27,3 +27,7 @@ Verified December 11, 2026 (America/Chicago).
 Prior web CNAME values for root and www: ascend-stack.github.io, Proxied, Auto TTL. These previously served a GitHub Pages 404; restoring them would restore that broken destination. Prefer Cloudflare deployment rollback for future content regressions.
 
 This record is excluded from the published allowlist. The GitHub repository itself remains public; excluded files are not confidential merely because they are absent from the website.
+
+## Card backgrounds — December 12, 2026
+
+Corporate dashboard first, IP Holdings second, per founder direction. IP capability cards use existing allowlisted engineering assets with contrast overlays. The 22-file build passed; Cloudflare deployed commit 4e93f5894a03db3cb05d47e268f8ef913208b5b9. Deployment preview visually checked. Versioned stylesheet reference added to refresh cached browsers. No public text or links changed.
