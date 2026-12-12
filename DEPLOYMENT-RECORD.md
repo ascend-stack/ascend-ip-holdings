@@ -1,0 +1,29 @@
+# IP Holdings public deployment record
+
+Verified December 11, 2026 (America/Chicago).
+
+## Restoration
+- Source: ascend-stack/ascend-ip-holdings, main.
+- Initial clean build commit: 541df407b792a5a014c56ce28b4e1a58ca651b57.
+- Cloudflare Pages project: ascend-ip-holdings.
+- Initial deployment: fca27ec3-ab74-49a5-b3bc-f06f1f736291.
+- Build command: node scripts/build-public.mjs.
+- Published directory: public-site (explicit 22-file allowlist; Cloudflare consumes _headers as configuration).
+- Root and www CNAME changed from ascend-stack.github.io to ascend-ip-holdings.pages.dev, Proxied, Auto TTL.
+- Both custom-domain associations moved from inactive legacy ascend-ip-holdings-site. Legacy project and deployment history retained.
+- Google Workspace MX and TXT records left unchanged.
+
+## Verification
+- Root homepage loads over HTTPS with existing metallic emblem/engineering design.
+- www redirects to root homepage.
+- Technology overview loads; shared stylesheet loaded with 13 CSS rules.
+- README.md and scripts/build-public.mjs show branded page-not-found output.
+- Emblem links to https://corporate.ascendstrategicholdingsllc.com/.
+- Local build/link/asset/allowlist checks passed before deployment.
+- Root domain shown Active, SSL enabled in Cloudflare. www initially Verifying while already resolving and redirecting.
+- Cloudflare displays a Git connection warning despite successful initial import/build; future automatic deployment requires verification.
+
+## Rollback reference
+Prior web CNAME values for root and www: ascend-stack.github.io, Proxied, Auto TTL. These previously served a GitHub Pages 404; restoring them would restore that broken destination. Prefer Cloudflare deployment rollback for future content regressions.
+
+This record is excluded from the published allowlist. The GitHub repository itself remains public; excluded files are not confidential merely because they are absent from the website.
