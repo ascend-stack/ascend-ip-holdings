@@ -265,7 +265,7 @@ Contact: licensing@ascendipholdings.com
               portfolio information is available under non-disclosure agreement.
             </p>
           </div>
-          <form id="inquiry-form">
+          <form id="licensing-inquiry" action="https://formspree.io/f/xzeggapb" method="POST" data-ascend-inquiry data-fallback-email="licensing@ascendipholdings.com" aria-label="IP licensing inquiry" aria-describedby="inquiry-privacy"><input type="hidden" name="_subject" value="ASCEND IP Holdings — Licensing inquiry"><input type="hidden" name="source_site" value="ascendipholdings.com"><input type="hidden" name="inquiry_type" value="IP licensing">
             <label for="name">Your name</label
             ><input
               id="name"
@@ -295,10 +295,9 @@ Contact: licensing@ascendipholdings.com
               required
               maxlength="4000"
             ></textarea
-            ><button class="button" type="submit">Prepare email inquiry</button>
-            <p class="hint">
-              Opens a draft in your email application. Nothing is submitted
-              through this website.
+            ><button class="button" type="submit">Send inquiry</button>
+            <p class="hint" id="inquiry-privacy">
+              Your inquiry is processed through Formspree and delivered to ASCEND for review and follow-up. No email application is needed. Please do not include confidential documents, identification numbers, or financial information.
             </p>
             <p class="hint status" role="status"></p>
           </form>
@@ -319,6 +318,6 @@ Contact: licensing@ascendipholdings.com
         </div>
       </footer>
     </main>
-    <script src="brand-preview.js" defer></script>
+    <script src="brand-preview.js" defer></script><script src="inquiry.js?v=20261215-formspree" defer></script>
   </body>
 </html>
